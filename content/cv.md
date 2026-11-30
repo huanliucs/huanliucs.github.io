@@ -14,10 +14,10 @@
 
 ## Experience
 
-**National University of Singapore (NUS)**, Visiting Ph.D. Researcher, *Jun. 2026 – Present*
+**National University of Singapore (NUS)**, Visiting Ph.D. Student, *Jun. 2026 – Present*
 - Supervised by [Prof. See-Kiong Ng](https://www.comp.nus.edu.sg/~ngsk/)
 
-**University of Sydney (USYD)**, Visiting Ph.D. Researcher, *Mar. 2025 – Mar. 2026*
+**University of Sydney (USYD)**, Visiting Ph.D. Student, *Mar. 2025 – Mar. 2026*
 - Supervised by [Prof. Jie Yin](https://sites.google.com/site/csyinjie/)
 
 ## Research Experience

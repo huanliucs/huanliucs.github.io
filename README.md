@@ -8,7 +8,7 @@ This repository contains the source code and bilingual content for my personal a
 
 ## About Me
 
-I am a PhD Candidate in the School of Cyberspace at [Hangzhou Dianzi University](https://www.hdu.edu.cn), advised by [Prof. Pengfei Jiao](https://cspjiao.github.io/). I am currently a Visiting Ph.D. Researcher at the [National University of Singapore](https://www.nus.edu.sg/), supervised by [Prof. See-Kiong Ng](https://www.comp.nus.edu.sg/~ngsk/). Previously, I was a Visiting Ph.D. Researcher at the [University of Sydney](https://www.sydney.edu.au/), supervised by [Prof. Jie Yin](https://sites.google.com/site/csyinjie/).
+I am a PhD Candidate in the School of Cyberspace at [Hangzhou Dianzi University](https://www.hdu.edu.cn), advised by [Prof. Pengfei Jiao](https://cspjiao.github.io/). I am currently a Visiting Ph.D. Student at the [National University of Singapore](https://www.nus.edu.sg/), supervised by [Prof. See-Kiong Ng](https://www.comp.nus.edu.sg/~ngsk/). Previously, I was a Visiting Ph.D. Student at the [University of Sydney](https://www.sydney.edu.au/), supervised by [Prof. Jie Yin](https://sites.google.com/site/csyinjie/).
 
 My research focuses on Graph Learning, with particular interest in Dynamic Heterogeneous Graphs and Foundation Models for graph-structured temporal data.
 
