@@ -4,8 +4,8 @@ title = "About"
 [profile]
 research_interests = [
   "Graph Learning",
-  "Dynamic Heterogeneous Graph",
-  "Foundation Models"
+  "Graph Anomaly Detection",
+  "Graph Foundation Model"
 ]
 
 [[sections]]

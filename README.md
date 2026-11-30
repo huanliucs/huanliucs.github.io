@@ -15,8 +15,8 @@ My research focuses on Graph Learning, with particular interest in Dynamic Heter
 ## Research Interests
 
 - Graph Learning
-- Dynamic Heterogeneous Graphs
-- Foundation Models
+- Graph Anomaly Detection
+- Graph Foundation Model
 
 ## Recent Highlights
 

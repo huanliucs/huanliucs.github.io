@@ -4,8 +4,8 @@ title = "关于我"
 [profile]
 research_interests = [
   "图学习",
-  "动态异质图",
-  "基础模型"
+  "图异常检测",
+  "图基础模型"
 ]
 
 [[sections]]
